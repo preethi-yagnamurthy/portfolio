@@ -497,6 +497,13 @@ window.SITE_DATA = {
   ],
   teluguCoverSongs: [
     {
+      title: "Nuvve Nuvve",
+      isPortrait: true,
+      description: "Telugu cover",
+      videoPath: "assets/media/nuvve-nuvve-cover.mp4",
+      posterPath: "assets/media/nuvve-nuvve-cover.webp"
+    },
+    {
       title: "Srilatha",
       description: "Telugu cover",
       videoPath: "assets/media/srilatha-cover.mp4",

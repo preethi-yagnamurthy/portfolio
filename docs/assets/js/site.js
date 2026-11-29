@@ -550,6 +550,7 @@
           <div class="music-video-feature__media">
             <video
               class="music-video-feature__player"
+              ${feature.isPortrait ? 'style="width: auto; max-width: 100%; height: auto; max-height: 65svh; aspect-ratio: auto; object-fit: contain; margin-inline: auto;"' : ""}
               controls
               preload="metadata"
               playsinline
