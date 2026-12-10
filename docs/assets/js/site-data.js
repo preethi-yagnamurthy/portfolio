@@ -655,6 +655,11 @@ window.SITE_DATA = {
       trust: "public-profile",
       fallback: "JioSaavn artist profile",
     },
+    {
+      label: "IMDbPro",
+      url: "https://imdb.me/preethiyagnamurthy",
+      iconPath: "assets/icons/imdbpro.svg",
+    },
   ],
   bandLinks: [
     {
