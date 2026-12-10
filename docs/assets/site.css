@@ -1099,10 +1099,9 @@ h1 {
   filter: brightness(0) saturate(100%) invert(77%) sepia(39%) saturate(589%) hue-rotate(2deg) brightness(93%) contrast(87%);
 }
 
-.floating-dock .social-dot__image[src$="imdbpro.svg"] {
-  width: 1.8rem;
-  height: 1.8rem;
-  filter: none;
+.floating-dock .social-dot__image[src^="assets/icons/imdbpro.svg"] {
+  width: 1.95rem;
+  height: 1.5rem;
 }
 
 .social-dot__fallback {
