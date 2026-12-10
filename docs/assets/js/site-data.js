@@ -658,7 +658,7 @@ window.SITE_DATA = {
     {
       label: "IMDbPro",
       url: "https://imdb.me/preethiyagnamurthy",
-      iconPath: "assets/icons/imdbpro.svg?v=3",
+      iconPath: "assets/icons/imdbpro.svg?v=4",
     },
   ],
   bandLinks: [
