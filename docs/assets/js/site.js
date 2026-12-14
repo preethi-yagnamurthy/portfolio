@@ -658,6 +658,10 @@
               ${(site.tamilCoverSongs || []).map(renderPlaybackFeature).join("")}
             </div>
           </section>
+          <section aria-labelledby="covers-malayalam-heading">
+            <h3 id="covers-malayalam-heading">Malayalam</h3>
+            ${(site.malayalamCoverSongs || []).map(renderPlaybackFeature).join("")}
+          </section>
           <section aria-labelledby="covers-telugu-heading">
             <h3 id="covers-telugu-heading">Telugu</h3>
             ${(site.teluguCoverSongs || []).map(renderPlaybackFeature).join("")}

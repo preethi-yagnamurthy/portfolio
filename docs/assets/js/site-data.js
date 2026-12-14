@@ -495,6 +495,15 @@ window.SITE_DATA = {
       posterPath: "assets/media/ennulle-ennulle-tamil.jpg"
     }
   ],
+  malayalamCoverSongs: [
+    {
+      title: "Karale karalinte karale",
+      isPortrait: true,
+      description: "Malayalam cover",
+      videoPath: "assets/media/karale-karalinte-karale.mp4",
+      posterPath: "assets/media/karale-karalinte-karale.webp"
+    }
+  ],
   teluguCoverSongs: [
     {
       title: "Nuvve Nuvve",
