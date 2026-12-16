@@ -585,7 +585,7 @@
       <article class="music-video-feature">
         <div class="music-video-feature__art">
           <h3>${feature.title}</h3>
-          <p class="music-video-feature__meta">${feature.description}</p>
+          ${feature.description ? `<p class="music-video-feature__meta">${feature.description}</p>` : ""}
           ${linkMarkup}
         </div>
 
@@ -658,11 +658,11 @@
               ${(site.tamilCoverSongs || []).map(renderPlaybackFeature).join("")}
             </div>
           </section>
-          <section aria-labelledby="covers-malayalam-heading">
+          <section class="cover-language-stack" aria-labelledby="covers-malayalam-heading">
             <h3 id="covers-malayalam-heading">Malayalam</h3>
             ${(site.malayalamCoverSongs || []).map(renderPlaybackFeature).join("")}
           </section>
-          <section aria-labelledby="covers-telugu-heading">
+          <section class="cover-language-stack" aria-labelledby="covers-telugu-heading">
             <h3 id="covers-telugu-heading">Telugu</h3>
             ${(site.teluguCoverSongs || []).map(renderPlaybackFeature).join("")}
           </section>

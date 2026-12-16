@@ -407,6 +407,20 @@ main {
   margin-bottom: 1rem;
 }
 
+@media (min-width: 861px) {
+  #cover-songs .cover-language-stack .music-video-feature {
+    width: 100%;
+    margin: 0;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+    gap: 0.4rem;
+  }
+
+  #cover-songs .cover-language-stack .music-video-feature + .music-video-feature {
+    margin-top: 0.75rem;
+  }
+}
+
 #cover-songs .cover-language-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

@@ -482,7 +482,6 @@ window.SITE_DATA = {
   tamilCoverSongs: [
     {
       title: "Vaseegara",
-      description: "Tamil cover",
       mediaType: "audio",
       audioPath: "assets/media/vaseegara-tamil.m4a",
       posterPath: "assets/media/vaseegara-tamil.jpg",
@@ -490,7 +489,6 @@ window.SITE_DATA = {
     },
     {
       title: "Ennulle ennulle",
-      description: "Tamil cover",
       videoPath: "assets/media/ennulle-ennulle-tamil.mp4",
       posterPath: "assets/media/ennulle-ennulle-tamil.jpg"
     }
@@ -499,7 +497,6 @@ window.SITE_DATA = {
     {
       title: "Karale karalinte karale",
       isPortrait: true,
-      description: "Malayalam cover",
       videoPath: "assets/media/karale-karalinte-karale.mp4",
       posterPath: "assets/media/karale-karalinte-karale.webp"
     }
@@ -508,13 +505,11 @@ window.SITE_DATA = {
     {
       title: "Nuvve Nuvve",
       isPortrait: true,
-      description: "Telugu cover",
       videoPath: "assets/media/nuvve-nuvve-cover.mp4",
       posterPath: "assets/media/nuvve-nuvve-cover.webp"
     },
     {
       title: "Srilatha",
-      description: "Telugu cover",
       videoPath: "assets/media/srilatha-cover.mp4",
       posterPath: "assets/media/srilatha-cover.webp"
     }
