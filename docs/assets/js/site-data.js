@@ -213,6 +213,11 @@ window.SITE_DATA = {
       linkLabel: "View Ad",
       trust: "artist-provided",
     },
+    {
+      title: "Voiceover for a fashion brand",
+      videoPath: "assets/media/voiceover-fashion-brand.mp4",
+      trust: "artist-provided",
+    },
   ],
   upcomingHighlights: [
     {

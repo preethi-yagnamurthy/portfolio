@@ -62,6 +62,7 @@
     "Voice artist : Web Series - \"Avida ma Avide\"",
     "Actor - Apple Ad",
     "Actor - LRSA Battery Ad",
+    "Voiceover for a fashion brand",
   ];
   const musicSubsections = [
     { label: "Cover songs", href: "#cover-songs", section: "music" },
@@ -422,7 +423,7 @@
       <article class="voiceover-list__item">
         <div class="voiceover-list__body">
           <h3>${item.title}</h3>
-          <p class="voiceover-list__desc">${item.description}</p>
+          ${item.description ? `<p class="voiceover-list__desc">${item.description}</p>` : ""}
           ${mediaMarkup}
           ${renderHighlightActions(item, "voiceover-list__link", "voiceover-list__actions")}
         </div>
