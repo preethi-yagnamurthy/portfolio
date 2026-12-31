@@ -665,6 +665,11 @@ window.SITE_DATA = {
       fallback: "JioSaavn artist profile",
     },
     {
+      label: "Gaana",
+      url: "https://gaana.com/artist/preethi-yagnamurthy",
+      iconPath: "assets/icons/gaana.svg",
+    },
+    {
       label: "IMDbPro",
       url: "https://imdb.me/preethiyagnamurthy",
       iconPath: "assets/icons/imdbpro.svg?v=4",

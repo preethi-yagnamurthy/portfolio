@@ -3484,7 +3484,7 @@ body.nav-open .consent-banner {
   }
 
   .floating-dock {
-    width: min(calc(100% - 1rem), 20rem);
+    width: min(calc(100% - 1rem), 22rem);
     bottom: 0.55rem;
     padding: 0.55rem 0.5rem;
     border-radius: 999px;
@@ -3506,6 +3506,10 @@ body.nav-open .consent-banner {
   .floating-dock__socials {
     flex-shrink: 0;
     justify-content: center;
+  }
+
+  .floating-dock .social-dot {
+    width: min(2.15rem, calc((100vw - 4.9rem) / 8));
   }
 
   .social-dot {
